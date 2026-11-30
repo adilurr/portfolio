@@ -1,11 +1,28 @@
 # Adilur Rahman — Portfolio
 
-Personal portfolio for Adilur Rahman, Software Engineer. The site highlights selected full-stack, cloud, and computer-vision projects, technical skills, education, and certifications.
+Personal portfolio for Adilur Rahman, Software Engineer.
 
 ## Run locally
 
-This is a static site. Open `index.html` in a browser or serve the repository with any static file server. No build step is required.
+Open `index.html` directly or serve the repository with a static server:
+
+```bash
+python3 -m http.server 4173
+```
+
+Visit `http://localhost:4173`.
+
+## Features
+
+- Responsive portfolio layout
+- Project and certification sections
+- Mobile navigation
+- Scroll progress and reveal effects
+- Active navigation highlighting
+- Reduced-motion support
+- Print-friendly résumé styling
+- Open Graph, Twitter card, favicon, and Person structured data
 
 ## Assets
 
-The GeeksforGeeks Data Structures and Algorithms certificate (`GFG.png`) and NPTEL Cloud Computing certificate (`NP.png`) are displayed in the certifications section. Project and hero photography is loaded from Unsplash.
+`GFG.png` and `NP.png` contain the available certification images. Project and About photography is loaded from Unsplash; the hero portrait uses Adilur's GitHub avatar.
