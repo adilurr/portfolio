@@ -4,88 +4,117 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f4f1e9">
-  <meta name="description" content="Adilur Rahman is a software engineer who builds thoughtful full-stack products, cloud systems, and applied machine learning tools.">
-  <title>Adilur Rahman® — Software Engineer & Builder</title>
+  <meta name="description" content="Adilur Rahman — Software Engineer building full-stack applications, cloud systems, and applied machine learning.">
+  <title>Adilur Rahman — Software Engineer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
 <body>
-  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress"></span></div>
-  <header class="site-header">
-    <nav class="nav shell" aria-label="Main navigation">
-      <a class="brand" href="#top" aria-label="Adilur Rahman home">adilur<span>®</span></a>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress"><span id="progress"></span></div>
+
+  <header class="header">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Adilur Rahman, home">adilur<span>®</span></a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><i></i><i></i></button>
       <div class="nav-links" id="nav-links">
-        <a href="#work">Selected work <span>01</span></a><a href="#about">About <span>02</span></a><a href="#certifications">Credentials <span>03</span></a>
-        <a class="nav-cta" href="mailto:adilurr192@gmail.com">Let’s talk <b aria-hidden="true">↗</b></a>
+        <a href="#work">Work <small>01</small></a>
+        <a href="#about">About <small>02</small></a>
+        <a href="#credentials">Credentials <small>03</small></a>
+        <a class="nav-cta" href="mailto:adilurr192@gmail.com">Let’s talk ↗</a>
       </div>
     </nav>
   </header>
 
-  <main id="top">
-    <section class="hero shell">
-      <div class="hero-kicker"><span class="live-dot"></span> SOFTWARE ENGINEER <span class="kicker-divider">/</span> INDIA <span class="kicker-year">2026</span></div>
-      <div class="hero-main">
+  <main id="main">
+    <section class="hero wrap" id="top">
+      <div class="hero-meta"><span><i></i> Available for opportunities</span><span>India · 2026</span></div>
+      <div class="hero-grid">
         <div class="hero-copy">
-          <h1>Ideas into<br><span class="hero-line-two">things<span class="hero-period">.</span></span></h1>
-          <div class="hero-bottom-copy"><p class="hero-description">I’m Adilur — a software engineer building useful digital products, from the first line of code to the cloud.</p>
-            <div class="hero-actions"><a class="button button-dark" href="#work">See what I make <span>↓</span></a><a class="quiet-link" href="https://github.com/adilurr" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+          <h1>Ideas into<br><strong>things<span>.</span></strong></h1>
+          <div class="hero-lead">
+            <p>I’m Adilur — a software engineer building useful digital products, from the first line of code to the cloud.</p>
+            <div class="hero-actions">
+              <a class="button" href="#work">Explore my work <b>↓</b></a>
+              <a class="quiet-link" href="https://github.com/adilurr" target="_blank" rel="noreferrer">GitHub ↗</a>
+            </div>
           </div>
         </div>
-        <div class="hero-art" aria-label="Adilur Rahman's GitHub portrait">
-          <img class="hero-portrait" src="https://avatars.githubusercontent.com/u/45394728?v=4" alt="Adilur Rahman">
-          <div class="art-sticker sticker-top">CODE<br>WITH<br>INTENT<span>✳</span></div>
-          <div class="art-sticker sticker-bottom">FULL STACK<br>× HUMAN FIRST</div>
-          <div class="art-spark spark-one">✳</div><div class="art-spark spark-two">✳</div>
-          <span class="art-coordinate">26°N · 80°E</span>
+
+        <figure class="hero-portrait">
+          <img src="https://avatars.githubusercontent.com/u/45394728?v=4" alt="Adilur Rahman" fetchpriority="high">
+          <figcaption><span>CODE × CURIOSITY</span><b>✳</b></figcaption>
+        </figure>
+      </div>
+      <div class="hero-footer"><span>REACT · FASTAPI · AWS · MACHINE LEARNING</span><a href="#work">SCROLL ↓</a></div>
+    </section>
+
+    <div class="ticker" aria-label="Skills and interests">
+      <div class="ticker-track"><span>BUILD <b>✳</b> DEPLOY <b>✳</b> LEARN <b>✳</b> IMPROVE <b>✳</b> </span><span aria-hidden="true">BUILD <b>✳</b> DEPLOY <b>✳</b> LEARN <b>✳</b> IMPROVE <b>✳</b> </span></div>
+    </div>
+
+    <section class="work section" id="work">
+      <div class="wrap">
+        <header class="section-heading">
+          <div><p class="eyebrow">Selected work <small>01 / 03</small></p><h2>Built with<br><em>purpose.</em></h2></div>
+          <p class="heading-note">A small collection of<br>full-stack and ML work.<br><span>2024—2025</span></p>
+        </header>
+        <div class="project-grid" id="project-grid"></div>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="wrap about-grid">
+        <figure class="about-image">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1100&q=88" alt="Developer workspace with a laptop and code">
+          <figcaption>LEARNING IN PUBLIC ✳</figcaption>
+        </figure>
+        <div class="about-copy">
+          <p class="eyebrow">A little about me <small>02 / 03</small></p>
+          <h2>Curiosity is my favourite <em>tool.</em></h2>
+          <p>Computer Science graduate from Lovely Professional University. I enjoy understanding how systems work, then making them cleaner, faster, and more useful.</p>
+          <p>My recent work spans NLP, computer vision, REST APIs, Docker, Terraform, and AWS.</p>
+          <div class="about-facts">
+            <div><span>Education</span><strong>B.Tech, CSE · 2026</strong></div>
+            <div><span>Problem solving</span><strong>250+ challenges</strong></div>
+            <div><span>Contests</span><strong>20+ competed in</strong></div>
+          </div>
         </div>
       </div>
-      <div class="hero-footer"><span>REACT&nbsp; · &nbsp;FASTAPI&nbsp; · &nbsp;AWS&nbsp; · &nbsp;MACHINE LEARNING</span><a href="#work">SCROLL TO EXPLORE <span>↓</span></a></div>
     </section>
 
-    <div class="marquee" aria-label="Designing, engineering, shipping, learning"><div class="marquee-track"><span>DESIGNING <b>✳</b> ENGINEERING <b>✳</b> SHIPPING <b>✳</b> LEARNING <b>✳</b> </span><span aria-hidden="true">DESIGNING <b>✳</b> ENGINEERING <b>✳</b> SHIPPING <b>✳</b> LEARNING <b>✳</b> </span></div></div>
-
-    <section class="work-section section" id="work">
-      <div class="shell">
-        <div class="section-heading"><div><p class="eyebrow">A FEW THINGS I’VE MADE <span>01 / 03</span></p><h2>Selected<br><em>work.</em></h2></div><p class="heading-aside">Small collection.<br>Big curiosity.<br><span>2024 — 2025</span></p></div>
-        <div class="project-grid" id="project-grid" aria-live="polite"></div>
-        <div class="work-foot"><span>ALWAYS BUILDING THE NEXT THING</span><a href="https://github.com/adilurr" target="_blank" rel="noreferrer">More experiments on GitHub ↗</a></div>
-      </div>
-    </section>
-
-    <section class="about-section section" id="about">
-      <div class="shell about-layout">
-        <figure class="about-portrait"><img src="https://avatars.githubusercontent.com/u/45394728?v=4" alt="Adilur Rahman"><figcaption><span>CURIOUS BY NATURE</span><b>✳</b></figcaption></figure>
-        <div class="about-copy"><p class="eyebrow">A LITTLE ABOUT ME <span>02 / 03</span></p><h2>Curiosity is<br>my favourite<br><em>tool.</em></h2><p class="about-paragraph">Computer Science graduate from Lovely Professional University. I like understanding how things work, then making them work better — whether that means a clean interface, a useful API, or a reliable deployment.</p><p class="about-paragraph">Lately, I’ve been exploring NLP, computer vision, and the space where solid engineering meets real-world problems.</p>
-          <div class="about-meta"><div><span>EDUCATION</span><strong>B.Tech · Computer Science</strong></div><div><span>FOCUS</span><strong>Full-stack · Cloud · ML</strong></div><div><span>PROBLEM SOLVING</span><strong>250+ challenges · 20+ contests</strong></div></div>
+    <section class="toolkit section" id="skills">
+      <div class="wrap">
+        <header class="toolkit-heading"><p class="eyebrow">Everyday toolkit <small>03 / 03</small></p><p>Tools change. The curiosity stays.</p></header>
+        <div class="pill-cloud">
+          <span class="featured">Python <b>↗</b></span><span>React</span><span class="outline">FastAPI</span><span>Docker</span><span class="featured">AWS <b>✳</b></span><span>C++</span><span class="outline">Terraform</span><span>OpenCV</span><span>Scikit-Learn</span><span>TensorFlow</span><span class="outline">GitHub Actions</span><span>Prometheus</span><span>Grafana</span><span>SQL</span><span>NLP</span>
         </div>
       </div>
     </section>
 
-    <section class="toolkit-section section" id="toolkit">
-      <div class="shell"><div class="toolkit-top"><p class="eyebrow">MY EVERYDAY TOOLKIT <span>03 / 03</span></p><p>Tools are just the beginning.<br>Here’s what I reach for.</p></div>
-        <div class="tool-cloud" aria-label="Technical skills"><span class="tool-pill pill-featured">Python <b>↗</b></span><span class="tool-pill">React</span><span class="tool-pill pill-outline">FastAPI</span><span class="tool-pill">Docker</span><span class="tool-pill pill-featured">AWS <b>✳</b></span><span class="tool-pill">JavaScript</span><span class="tool-pill pill-outline">Terraform</span><span class="tool-pill">OpenCV</span><span class="tool-pill">Scikit-Learn</span><span class="tool-pill pill-featured">NLP <b>✳</b></span><span class="tool-pill">TensorFlow</span><span class="tool-pill pill-outline">GitHub Actions</span><span class="tool-pill">C++</span><span class="tool-pill">Prometheus</span><span class="tool-pill">Pandas</span><span class="tool-pill pill-outline">Grafana</span><span class="tool-pill">SQL</span><span class="tool-pill">Jenkins</span><span class="tool-pill">NumPy</span></div>
-      </div>
-    </section>
-
-    <section class="credentials-section section" id="certifications">
-      <div class="shell"><div class="credentials-heading"><div><p class="eyebrow">PROOF OF THE LEARNING <span>01 / 02</span></p><h2>Little wins.<br><em>Long game.</em></h2></div><p>Learning never really<br>leaves the workbench.</p></div>
+    <section class="credentials section" id="credentials">
+      <div class="wrap">
+        <header class="credentials-heading"><div><p class="eyebrow">Proof of learning</p><h2>Little wins.<br><em>Long game.</em></h2></div><p>Always finding<br>the next thing to learn.</p></header>
         <div class="certificate-grid">
-          <a class="certificate-card" href="GFG.png" target="_blank" rel="noreferrer"><span class="certificate-image"><img src="GFG.png" alt="GeeksforGeeks Data Structures and Algorithms certificate" loading="lazy"></span><span class="certificate-label"><span><b>DATA STRUCTURES &amp; ALGORITHMS</b><small>GeeksforGeeks · Jun 2024</small></span><i>↗</i></span></a>
-          <a class="certificate-card" href="NP.png" target="_blank" rel="noreferrer"><span class="certificate-image"><img src="NP.png" alt="NPTEL Cloud Computing certificate from IIT Kharagpur" loading="lazy"></span><span class="certificate-label"><span><b>CLOUD COMPUTING</b><small>NPTEL · IIT Kharagpur · Dec 2024</small></span><i>↗</i></span></a>
+          <a class="certificate" href="GFG.png" target="_blank" rel="noreferrer"><span class="certificate-image"><img src="GFG.png" alt="GeeksforGeeks Data Structures and Algorithms certificate" loading="lazy"></span><span class="certificate-caption"><span><b>Data Structures &amp; Algorithms</b><small>GeeksforGeeks · 2024</small></span><i>↗</i></span></a>
+          <a class="certificate" href="NP.png" target="_blank" rel="noreferrer"><span class="certificate-image"><img src="NP.png" alt="NPTEL Cloud Computing certificate" loading="lazy"></span><span class="certificate-caption"><span><b>Cloud Computing</b><small>NPTEL · IIT Kharagpur · 2024</small></span><i>↗</i></span></a>
         </div>
-        <div class="other-certs"><span>ALSO IN THE TOOLBOX</span><p>Generative AI Fundamentals <b>Databricks · 2025</b></p><p>100 Days of Code: Python Pro Bootcamp <b>Udemy · 2023</b></p></div>
       </div>
     </section>
 
-    <section class="contact-section">
-      <div class="contact-shape shape-a"></div><div class="contact-shape shape-b"></div>
-      <div class="shell contact-inner"><p class="eyebrow">GOT A GOOD ONE? <span>LET’S TALK</span></p><h2>Let’s make<br>something <em>matter.</em></h2><a class="contact-button" href="mailto:adilurr192@gmail.com">adilurr192@gmail.com <span>↗</span></a><div class="contact-links"><a href="https://www.linkedin.com/in/adilurr" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/adilurr" target="_blank" rel="noreferrer">GitHub ↗</a><a href="tel:+916001585334">+91 6001585334</a></div></div>
+    <section class="contact">
+      <div class="wrap contact-inner">
+        <p class="eyebrow">Got something interesting?</p>
+        <h2>Let’s make<br><em>it happen.</em></h2>
+        <a class="contact-button" href="mailto:adilurr192@gmail.com">adilurr192@gmail.com <span>↗</span></a>
+        <div class="contact-links"><a href="https://github.com/adilurr" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/adilurr" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="tel:+916001585334">+91 6001585334</a></div>
+      </div>
     </section>
   </main>
-  <footer class="footer shell"><a class="brand" href="#top">adilur<span>®</span></a><span>MADE WITH CURIOSITY · <span id="year"></span></span><a href="#top">BACK TO THE TOP ↑</a></footer>
+
+  <footer class="footer wrap"><a class="brand" href="#top">adilur<span>®</span></a><span>Made with curiosity · <b id="year"></b></span><a href="#top">Back to top ↑</a></footer>
 </body>
 </html>
