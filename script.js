@@ -1,17 +1,37 @@
 const projects = [
-  {title:"Topic Intelligence Studio",date:"NOV 2024",category:"FULL-STACK / NLP",description:"A React and FastAPI app that transforms submitted text into useful LDA and NMF topic models.",image:"https://images.unsplash.com/photo-1455390582262-044cdda4e01f?auto=format&fit=crop&w=1400&q=88",alt:"Notebook and writing tools on a desk",tags:["React","FastAPI","NLP","Docker"],live:"https://topic-modelling-rouge.vercel.app",code:"https://github.com/adilurr/Topic-modelling"},
-  {title:"Object Detection API on AWS",date:"APR 2025",category:"CLOUD / COMPUTER VISION",description:"A Dockerized Python API deployed on ECS Fargate, provisioned with Terraform and supported by CI/CD monitoring.",image:"https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1400&q=88",alt:"Earth from space representing cloud infrastructure",tags:["Python","AWS","Terraform","Docker"],code:"https://github.com/adilurr"},
-  {title:"Weed Identification",date:"JAN 2025",category:"MACHINE LEARNING / CV",description:"An OpenCV prototype combining image preprocessing and ML models to identify weeds in crop imagery.",image:"https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1400&q=88",alt:"Green crop rows across a farm",tags:["Python","OpenCV","ML"],code:"https://github.com/adilurr"}
+  {slug:"topic-intelligence",title:"Topic Intelligence Studio",date:"NOV 2024",category:"FULL-STACK / NLP",status:"Live",description:"A React and FastAPI app that turns submitted text into LDA and NMF topic models.",tags:["React","FastAPI","NLP","Docker"],live:"https://topic-modelling-rouge.vercel.app",code:"https://github.com/adilurr/Topic-modelling",
+   problem:"Paste text, get LDA and NMF topics back without writing code. TODO: who it is for and what was hard.",
+   approach:["React front end sends the text to a FastAPI backend.","The backend fits LDA and NMF topic models and returns the topics.","Packaged with Docker."],
+   results:["TODO: add numbers, e.g. documents tested, response time, LDA vs NMF coherence."],next:["TODO: what you would improve with more time."]},
+  {slug:"object-detection-api",title:"Object Detection API",date:"APR 2025",category:"CLOUD / COMPUTER VISION",status:"In progress",description:"A Dockerized Python API for object detection, designed for ECS Fargate with Terraform and CI/CD.",tags:["Python","AWS","Terraform","Docker"],code:"",
+   problem:"TODO: what the API detects and who would call it.",
+   approach:["Python API wrapping an object-detection model, packaged with Docker.","Target deployment: ECS Fargate provisioned with Terraform, with CI/CD. TODO: mark which parts are done."],
+   results:["TODO: model used, inference latency, accuracy on a test set."],next:["TODO: what is left to build or deploy."]},
+  {slug:"weed-identification",title:"Weed Identification",date:"JAN 2025",category:"MACHINE LEARNING / CV",status:"Prototype",description:"An OpenCV prototype combining image preprocessing and ML models to identify weeds in crop imagery.",tags:["Python","OpenCV","ML"],code:"",
+   problem:"TODO: why weed identification matters and what the input images look like.",
+   approach:["Image preprocessing with OpenCV.","ML models identify weeds in crop imagery. TODO: name the models and dataset."],
+   results:["TODO: accuracy or precision on a held-out set."],next:["TODO: what you would improve."]}
 ];
-
 const arrow = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M7 5h12v12"/></svg>';
+const todo = t => t.replace(/TODO:(.*)$/, '<span class="todo">TODO:$1</span>');
+const list = a => `<ul>${a.map(x => `<li>${todo(x)}</li>`).join('')}</ul>`;
+const linkBtns = p => `${p.live ? `<a href="${p.live}" target="_blank" rel="noreferrer">Live demo ${arrow}</a>` : ''}${p.code ? `<a href="${p.code}" target="_blank" rel="noreferrer">Code ${arrow}</a>` : '<span class="soon">Repo coming soon</span>'}`;
+const shot = p => `<img src="assets/${p.slug}.png" alt="${p.title} screenshot" width="1400" height="900" loading="lazy" decoding="async">`;
 const grid = document.querySelector('#project-grid');
 if (grid) {
   grid.innerHTML = projects.map((p,i) => {
     const tags = p.tags.map(t => `<span>${t}</span>`).join('');
-    const live = p.live ? `<a href="${p.live}" target="_blank" rel="noreferrer">Live demo ${arrow}</a>` : '';
-    return `<article class="project-card reveal" style="--i:${i}"><a class="project-image" href="${p.live||p.code}" target="_blank" rel="noreferrer" aria-label="View ${p.title}"><img src="${p.image}" alt="${p.alt}" width="1400" height="900" loading="lazy" decoding="async"><span class="project-index">0${i+1}</span><b>${arrow}</b></a><div class="project-content"><p>${p.category}</p><h3>${p.title}</h3><div class="project-description">${p.description}</div><div class="project-bottom"><div class="project-tags">${tags}</div><div class="project-links">${live}<a href="${p.code}" target="_blank" rel="noreferrer">Code ${arrow}</a></div></div></div></article>`;
+    return `<article class="project-card reveal" style="--i:${i}"><a class="project-image" data-label="${p.title}" href="project.html?p=${p.slug}" aria-label="Case study: ${p.title}">${shot(p)}<span class="project-index">0${i+1}</span><b>${arrow}</b></a><div class="project-content"><p>${p.category} · ${p.status}</p><h3>${p.title}</h3><div class="project-description">${p.description}</div><div class="project-bottom"><div class="project-tags">${tags}</div><div class="project-links"><a href="project.html?p=${p.slug}">Case study ${arrow}</a>${linkBtns(p)}</div></div></div></article>`;
   }).join('');
+}
+const cs = document.querySelector('#case');
+if (cs) {
+  const p = projects.find(x => x.slug === new URLSearchParams(location.search).get('p'));
+  if (!p) cs.innerHTML = '<p>Project not found. <a href="index.html#work">Back to work</a></p>';
+  else {
+    document.title = `${p.title} — Adilur Rahman`;
+    cs.innerHTML = `<p class="eyebrow">${p.category} · ${p.date} · ${p.status}</p><h1>${p.title}</h1><p class="case-lead">${p.description}</p><div class="project-links case-links">${linkBtns(p)}</div><figure class="case-shot" data-label="Add assets/${p.slug}.png">${shot(p)}</figure><div class="case-grid"><section><h2>Problem</h2><p>${todo(p.problem)}</p></section><section><h2>Approach</h2>${list(p.approach)}</section><section><h2>Results</h2>${list(p.results)}</section><section><h2>What I’d improve</h2>${list(p.next)}</section></div><div class="project-tags">${p.tags.map(t => `<span>${t}</span>`).join('')}</div>`;
+  }
 }
 
 const toggle = document.querySelector('.menu-toggle');
@@ -36,7 +56,7 @@ const updateProgress = () => {
 addEventListener('scroll', updateProgress, {passive:true}); updateProgress();
 
 document.querySelectorAll('img').forEach(img => img.addEventListener('error', () => {
-  img.closest('.project-image, .certificate-image, .about-image')?.classList.add('image-failed');
+  img.closest('.project-image, .certificate-image, .case-shot')?.classList.add('image-failed');
   img.style.display = 'none';
 }, {once:true}));
 
