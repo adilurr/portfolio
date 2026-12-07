@@ -86,22 +86,23 @@ const projects = [
   {
     slug: "weed-identification",
     title: "Autonomous Weed Collection",
-    date: "2025—2026",
+    date: "DEC 2026",
     category: "COMPUTER VISION / ROBOTICS",
-    status: "Prototype",
-    description: "Agricultural computer vision prototype integrating YOLOv8m object detection, OpenCV, and drone imagery workflows to localize weeds for autonomous robotic collection.",
-    tags: ["YOLOv8", "OpenCV", "Python", "Computer Vision"],
+    status: "Live",
+    description: "Agricultural computer vision web app & FastAPI UAV Ground Control pipeline detecting crop rows vs. weeds, projecting GPS targets, and planning robotic collection paths.",
+    tags: ["OpenCV", "FastAPI", "YOLOv8", "Netlify"],
+    live: "https://autonomous-weed-collection.netlify.app",
     code: "https://github.com/adilurr/Autonomous-Weed-Collection-using-Drones-and-Robotics",
     image: "assets/weed-identification.svg",
     problem: "Manual weed removal in agricultural fields is labor-intensive and chemical herbicides harm crops; automated drone vision is needed to detect and localize weeds relative to crops for precision robotics.",
     approach: [
-      "Configured a YOLOv8m fine-tuning pipeline (ultralytics + supervision) targeting 2 classes (crop/weed) at 640x640 resolution using Adam optimizer on the WeedCrop dataset (2,469 training / 235 validation images referenced in the notebook).",
-      "Implemented OpenCV and Supervision detection plotting helpers alongside train/validation box, class, and DFL loss visualization.",
-      "Documented the end-to-end drone image capture, weed localization, and robotic actuation architecture in Research_Paper.pdf."
+      "Built a dual-engine detector (default Excess Green ExG-CV + optional YOLOv8m weights via YOLO_MODEL_PATH) paired with UAV telemetry GPS projection and nearest-neighbor rover tour planning.",
+      "Added a client-side browser ExG-CV engine so the Ground Control UI runs live on Netlify with zero cold start, alongside a FastAPI + Docker service and train.py for WeedCrop GPU fine-tuning.",
+      "Documented the UAV capture, weed localization, and robotic actuation architecture in Research_Paper.pdf."
     ],
     results: [
-      "Includes the complete YOLOv8m training/inference notebook (weed_detection_yolo8.ipynb) and research paper (Research_Paper.pdf).",
-      "Full held-out mAP/precision/recall reproduction locally requires downloading the external Kaggle WeedCrop dataset and completing GPU training to produce best.pt (documented in BENCHMARKS.md)."
+      "4/4 pytest API, projection, and validation tests passing; 100% crop/weed count match across 3 sample UAV scenes in 16-20 ms.",
+      "Deployed live on Netlify with interactive canvas bounding-box overlays, rover pathing, and JSON waypoint export."
     ],
     next: [
       "Run full 30-epoch GPU training on WeedCrop, export best.pt/ONNX weights, and benchmark held-out mAP@0.5, precision, and recall.",
