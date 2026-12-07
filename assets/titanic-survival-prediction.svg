@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 900" width="1400" height="900">
+  <rect width="1400" height="900" fill="#f6f1e7"/>
+  <rect width="1400" height="170" fill="#0f2439"/>
+  <rect y="170" width="1400" height="8" fill="#b07d2b"/>
+  <text x="88" y="68" fill="#e5c98b" font-family="monospace" font-size="22" letter-spacing="4">WHITE STAR LINE · VOYAGE MANIFEST NO. 1912</text>
+  <text x="88" y="128" fill="#fffdf8" font-family="Georgia, serif" font-size="50" font-weight="700">Titanic Survival Prediction</text>
+  <rect x="88" y="226" width="1224" height="310" rx="12" fill="#fffdf8" stroke="#d8ccb8" stroke-width="2"/>
+  <rect x="88" y="226" width="1224" height="62" rx="12" fill="#ede4d3"/>
+  <text x="120" y="266" fill="#0f2439" font-family="monospace" font-size="22" font-weight="700">FASTAPI + SCIKIT-LEARN LOGISTIC REGRESSION PIPELINE</text>
+  <rect x="120" y="320" width="360" height="110" rx="8" fill="#0f2439"/>
+  <text x="148" y="366" fill="#fffdf8" font-family="Georgia, serif" font-size="28" font-weight="700">1st Class · Female</text>
+  <text x="148" y="404" fill="#e5c98b" font-family="monospace" font-size="20">Age 35 · Fare £53.10 · Port S</text>
+  <rect x="510" y="320" width="360" height="110" rx="8" fill="#f6f1e7" stroke="#d8ccb8" stroke-width="2"/>
+  <text x="538" y="366" fill="#1e242b" font-family="Georgia, serif" font-size="28" font-weight="700">2nd Class · Child</text>
+  <text x="538" y="404" fill="#5c6670" font-family="monospace" font-size="20">Age 6 · Fare £33.00 · Port C</text>
+  <rect x="900" y="320" width="380" height="110" rx="8" fill="#f6f1e7" stroke="#d8ccb8" stroke-width="2"/>
+  <text x="928" y="366" fill="#1e242b" font-family="Georgia, serif" font-size="28" font-weight="700">3rd Class · Male</text>
+  <text x="928" y="404" fill="#5c6670" font-family="monospace" font-size="20">Age 22 · Fare £7.25 · Port S</text>
+  <text x="120" y="492" fill="#5c6670" font-family="monospace" font-size="21">ENDPOINTS: GET /  ·  GET /health  ·  GET /model-info  ·  POST /predict</text>
+  <rect x="88" y="572" width="1224" height="250" rx="12" fill="#fffdf8" stroke="#d8ccb8" stroke-width="2"/>
+  <rect x="128" y="616" width="290" height="106" rx="8" fill="#e6f4ec" stroke="#146c43" stroke-width="4"/>
+  <text x="273" y="682" text-anchor="middle" fill="#146c43" font-family="monospace" font-size="34" font-weight="700">SURVIVED</text>
+  <text x="462" y="646" fill="#5c6670" font-family="monospace" font-size="22">SURVIVAL PROBABILITY: 89.1%</text>
+  <rect x="462" y="666" width="800" height="24" rx="4" fill="#ede4d3"/>
+  <rect x="462" y="666" width="712" height="24" rx="4" fill="#146c43"/>
+  <text x="462" y="756" fill="#0f2439" font-family="monospace" font-size="23" font-weight="700">TEST ACC: 80.45%   |   ROC-AUC: 0.8437   |   5-FOLD CV: 79.35%   |   RELEASE: v1.0.0</text>
+</svg>
