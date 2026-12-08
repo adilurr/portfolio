@@ -1,0 +1,16 @@
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Local environment & logs
+.env
+.env.*
+*.log
+
+# Editor directories
+.vscode/
+.idea/
+
+# Optional local Node / build outputs
+node_modules/
+dist/
